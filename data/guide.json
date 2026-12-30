@@ -2380,6 +2380,188 @@
    "checked": "2026"
   },
   {
+   "id": "mjabb",
+   "name": "مجبب السمحانية",
+   "kind": "مقهى",
+   "area": "حي سمحان، الدرعية",
+   "p": "رقاق محشي بالجبن أو بالشكشوكة الحائلية، والحالي منه بالتمر والهيل. جلسات واطية مثل المجلس ونار في الخارج، ومعها شاهي مدخن بحطب السمر.",
+   "tags": [
+    "turath",
+    "taste",
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "Mjabb Samhaniya مجبب السمحانية الدرعية",
+   "src": [
+    "e1",
+    "e2",
+    "e3"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ruh-samhan",
+   "name": "روح سمحان",
+   "kind": "مقهى",
+   "area": "حي سمحان، الدرعية",
+   "p": "شاهي وكرك وقهوة سعودية بين بيوت السمحانية. اطلب «فطيرة الدرعية»، ومعها حب ومكسرات للي ناوي يطوّل السهرة.",
+   "tags": [
+    "turath",
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family"
+   ],
+   "map": "روح سمحان السمحانية الدرعية",
+   "src": [
+    "e4",
+    "e5",
+    "c19"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "riwaq",
+   "name": "رواق السمحانية",
+   "kind": "مقهى",
+   "area": "حي سمحان، الدرعية",
+   "p": "مقهى شاهي بنكهات مختلفة داخل أزقة السمحانية. وقفة خفيفة وأنت تمشي بين البيوت.",
+   "tags": [
+    "turath",
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family"
+   ],
+   "map": "رواق السمحانية الدرعية",
+   "src": [
+    "c18"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "dolmat-ummi",
+   "name": "دولمة أمي",
+   "kind": "مطعم",
+   "area": "الدرعية، غرب حي سمحان",
+   "p": "مطعم عائلي واسمه يقول وش يطبخ. يفتح من العصر إلى الليل، والأدلة تختلف في أيام إجازته، فاتصل قبل ما تطلع.",
+   "tags": [
+    "turath",
+    "taste"
+   ],
+   "near": null,
+   "who": [
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "Doulmt Omy دولمة أمي الدرعية",
+   "src": [
+    "e8",
+    "e9"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "leen-areeka",
+   "name": "لين عريكة",
+   "kind": "مطعم",
+   "area": "حي سمحان، الدرعية",
+   "p": "مطبخ سعودي على اسم أكلته: العريكة. وهو قريب من بيوت سمحان، فخلّه عشاك بعد المشي.",
+   "tags": [
+    "turath",
+    "near"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "leen areeka الدرعية",
+   "src": [
+    "c19"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "sewan",
+   "name": "صيوان",
+   "kind": "مقهى",
+   "area": "طريق الملك فهد، الدرعية",
+   "p": "يسمّي نفسه «بيت الضيافة المحلي»، ومن أعلى مقاهي الدرعية تقييمًا في دليل اسأل ليلى: 4.8 من 5.",
+   "tags": [
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family"
+   ],
+   "map": "صيوان بيت الضيافة المحلي الدرعية",
+   "src": [
+    "c19"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "mjabb-samra",
+   "name": "مجبب سمرة",
+   "kind": "مقهى",
+   "area": "المسيند، الدرعية",
+   "p": "مقهى ثانٍ على اسم المجبب، غير اللي في السمحانية. تقييمه 4.5 من 5 في دليل اسأل ليلى.",
+   "tags": [
+    "turath"
+   ],
+   "near": "حي سمحان",
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مجبب سمرة الدرعية",
+   "src": [
+    "c19"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "barwaz",
+   "name": "ديوانية البرواز",
+   "kind": "مقهى",
+   "area": "الدرعية الجديدة",
+   "p": "مقهى باسم الديوانية، بعيد عن زحمة المطل. تقييمه 4.8 من 5 في دليل اسأل ليلى.",
+   "tags": [
+    "turath"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family"
+   ],
+   "map": "ديوانية البرواز الدرعية",
+   "src": [
+    "c19"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
    "id": "bateel",
    "name": "كافيه بتيل الطريف",
    "kind": "مقهى",
@@ -2739,6 +2921,99 @@
     "c48"
    ],
    "checked": "2026-09-24"
+  },
+  {
+   "id": "hummus-alhara",
+   "name": "حمص الحارة",
+   "kind": "مطعم",
+   "area": "الدرعية الجديدة",
+   "p": "فطور حارة: الحمص هو صاحب المكان، وأكثر من 900 تقييم توصله إلى 4.7 من 5 في دليل اسأل ليلى.",
+   "tags": [
+    "kids"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "حمص الحارة الدرعية",
+   "src": [
+    "c19"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "dandouh",
+   "name": "دندوح",
+   "kind": "مطعم",
+   "area": "حي الخالدية، الدرعية",
+   "p": "فطور شامي لكل البيت: فول وفلافل ومناقيش، وفتة شامية بالسمنة.",
+   "tags": [
+    "taste",
+    "kids"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "مطعم دندوح الدرعية",
+   "src": [
+    "e10"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "burger-tuwaiq",
+   "name": "برجر طويق",
+   "kind": "مطعم",
+   "area": "حي سمحان، الدرعية",
+   "p": "برجر مشوي على الفحم، وعنده نوع مدخن. «برجر طويق» بـ27 ريالًا في قائمة التوصيل، وينفع إذا العيال ما يبون شعبي.",
+   "tags": [
+    "taste",
+    "near",
+    "kids"
+   ],
+   "near": null,
+   "who": [
+    "solo",
+    "duo",
+    "family",
+    "kids"
+   ],
+   "map": "برجر طويق السمحانية الدرعية",
+   "src": [
+    "c18",
+    "e11"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "hanoverian",
+   "name": "هانوفيريان",
+   "kind": "حلا",
+   "area": "طريق الملك فهد، البجيري",
+   "p": "قهوة وترافل وكيك، وجلسات خارجية. محطة حلا قريبة من مطل البجيري.",
+   "tags": [
+    "taste",
+    "near"
+   ],
+   "near": "مطل البجيري",
+   "who": [
+    "solo",
+    "duo",
+    "family"
+   ],
+   "map": "Hanoverian Diriyah هانوفيريان الدرعية",
+   "src": [
+    "e12",
+    "e13"
+   ],
+   "checked": "2026-12-30"
   },
   {
    "id": "amazonia",
@@ -6748,6 +7023,83 @@
    "pub": "الشرق الأوسط",
    "url": "https://english.aawsat.com/node/4889931",
    "date": "2024-03-03"
+  },
+  {
+   "id": "e1",
+   "title": "Where to try authentic Saudi coffee in Riyadh",
+   "pub": "Sandy Times",
+   "url": "https://sandytimes.ae/articles/3116/where-to-try-authentic-saudi-coffee-in-riyadh",
+   "date": "2025-09-09"
+  },
+  {
+   "id": "e2",
+   "title": "قائمة مجبب",
+   "pub": "مجبب",
+   "url": "https://mjabb.yallaqrcodes.com/branch/1/",
+   "date": null
+  },
+  {
+   "id": "e3",
+   "title": "Mjabb, Samhaniya",
+   "pub": "Wanderlog",
+   "url": "https://wanderlog.com/place/details/13253655/mjabb-samhaniya",
+   "date": null
+  },
+  {
+   "id": "e4",
+   "title": "قائمة روح سمحان",
+   "pub": "روح سمحان",
+   "url": "https://rwh-smhan.yallaqrcodes.com/branch/1/",
+   "date": null
+  },
+  {
+   "id": "e5",
+   "title": "منيو توصيل روح سمحان",
+   "pub": "هنقرستيشن",
+   "url": "https://hungerstation.com/sa-ar/restaurants/regions/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A/rowh-smahan-183961",
+   "date": null
+  },
+  {
+   "id": "e8",
+   "title": "دولمت أومي",
+   "pub": "دليل السعودية saudidir",
+   "url": "https://saudidir.com/ar/ksa/doulmt-omy/",
+   "date": null
+  },
+  {
+   "id": "e9",
+   "title": "Doulmt Omy",
+   "pub": "magicpin",
+   "url": "https://magicpin.com/saudi-arabia/Riyadh/At-turaif/Restaurant/Doulmt-Omy/store/22864b1",
+   "date": null
+  },
+  {
+   "id": "e10",
+   "title": "منيو توصيل دندوح في الدرعية",
+   "pub": "هنقرستيشن",
+   "url": "https://hungerstation.com/sa-ar/restaurants/regions/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9/%D8%AF%D9%86%D8%AF%D9%88%D8%AD-122243",
+   "date": null
+  },
+  {
+   "id": "e11",
+   "title": "منيو توصيل برجر طويق في الدرعية",
+   "pub": "هنقرستيشن",
+   "url": "https://hungerstation.com/sa-ar/restaurant/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9/110470",
+   "date": null
+  },
+  {
+   "id": "e12",
+   "title": "Hanoverian",
+   "pub": "Saudi Coffee Crafters",
+   "url": "https://saudicoffeecrafters.com/?p=12840",
+   "date": "2025-12-18"
+  },
+  {
+   "id": "e13",
+   "title": "Hanoverian, Riyadh",
+   "pub": "Wanderlog",
+   "url": "https://wanderlog.com/place/details/3988583/hanoverian",
+   "date": null
   }
  ]
 }

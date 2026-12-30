@@ -5,7 +5,7 @@
 - الإعداد: نايف الدريويش (Naif Alduraywish)
 - اللغة: العربية
 - دليل مستقل، لا يمثّل أي جهة رسمية
-- آخر مراجعة: 2026-12-29
+- آخر مراجعة: 2026-12-30
 - بيانات الأماكن بصيغة JSON: https://diriyah.naifalduraywish.com/places.json
 - عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
 
@@ -42,7 +42,7 @@
 - [أسئلة عن الدرعية](https://diriyah.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
 - [معالم الدرعية](https://diriyah.naifalduraywish.com/landmarks.html): 23 معلمًا بمواعيدها
 - [قبل ما تجي](https://diriyah.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
-- [وين تاكل وتتقهوى](https://diriyah.naifalduraywish.com/eat.html): 42 مكانًا للأكل والقهوة
+- [وين تاكل وتتقهوى](https://diriyah.naifalduraywish.com/eat.html): 54 مكانًا للأكل والقهوة
 - [السفرة](https://diriyah.naifalduraywish.com/food.html): 13 صنفًا ومتى تؤكل
 - [بيت من طين](https://diriyah.naifalduraywish.com/history.html): الجدار والباب وأسماء الغرف
 - [الوادي](https://diriyah.naifalduraywish.com/nature.html): الوادي والشعاب والنخل والجو
