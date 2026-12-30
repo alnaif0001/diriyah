@@ -1,0 +1,581 @@
+{
+ "city": "الدرعية",
+ "updated": "2026-12-29",
+ "source": "https://diriyah.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "turaif",
+   "name": "حي الطريف",
+   "area": "ضفة وادي حنيفة",
+   "about": "13 قصرًا من الطين فوق الوادي بنحو 20 مترًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/at-turaif.html",
+   "note": "السبت إلى الخميس من 10 صباحًا إلى 12 الليل، الجمعة من 2 ظهرًا إلى 12 الليل، وآخر دخول 11 الليل. قصر سلوى والمتاحف من 5 العصر فقط. بتذكرة الدرعية وحسب الإتاحة (صفحة التذاكر، نسخة 28 ديسمبر 2026)",
+   "geo": [
+    24.73413,
+    46.57247
+   ]
+  },
+  {
+   "id": "salwa",
+   "name": "قصر سلوى",
+   "area": "مدخل حي الطريف",
+   "about": "سبعة مبانٍ تلاصقت وصارت قصرًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%B3%D9%84%D9%88%D9%89%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/salwa-palace.html",
+   "note": "كل يوم من 5 العصر إلى 12 الليل حسب موقع الدرعية (قُرئ 29 ديسمبر 2026)، والدخول ضمن تذكرة الدرعية. عرض الضوء على جدرانه يومي حتى 17 يناير 2027: بالعربي 7 و9 و11 ليلًا، وبالإنجليزي 6 و8 و10",
+   "geo": [
+    24.733,
+    46.5751
+   ]
+  },
+  {
+   "id": "turaif-galleries",
+   "name": "متاحف الطريف: الدرعية والحربي والخيل والعمارة",
+   "area": "حي الطريف",
+   "about": "4 متاحف ما تفتح إلا العصر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%A7%D8%AD%D9%81%20%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%81%3A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A%20%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D9%84%20%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-museums.html",
+   "note": "كل يوم من 5 العصر إلى 12 الليل حسب موقع الدرعية (قُرئ 29 ديسمبر 2026)، والدخول ضمن تذكرة الدرعية",
+   "geo": [
+    24.733,
+    46.5751
+   ]
+  },
+  {
+   "id": "bayt-almal",
+   "name": "بيت المال ومتحف التجارة والمال",
+   "area": "ملاصق لقصر سلوى",
+   "about": "خزنة الدولة صارت متحف فلوس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%20%D9%88%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-museums.html",
+   "note": "داخل الطريف. ما وجدنا صفحة رسمية بمواعيده، وبقية المتاحف تفتح من 5 العصر"
+  },
+  {
+   "id": "thunayyan",
+   "name": "قصر الأمير ثنيان بن سعود",
+   "area": "جنوب غرب الطريف، على شعيب حبيكر",
+   "about": "قصر مثلث لأمير كفيف وقف مكتبته",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%AB%D9%86%D9%8A%D8%A7%D9%86%20%D8%A8%D9%86%20%D8%B3%D8%B9%D9%88%D8%AF%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-palaces.html",
+   "note": "داخله فُتح ضمن برنامج «هل القصور» من 19 نوفمبر 2025 إلى 11 فبراير 2026. ما وجدنا إعلانًا لعودته حتى 29 ديسمبر 2026، فاسأل عند مدخل الطريف"
+  },
+  {
+   "id": "saad-nasir",
+   "name": "قصر سعد بن سعود وجاره قصر ناصر",
+   "area": "غرب الطريف",
+   "about": "أول قصرين رجعوا من الأنقاض",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%B3%D8%B9%D8%AF%20%D8%A8%D9%86%20%D8%B3%D8%B9%D9%88%D8%AF%20%D9%88%D8%AC%D8%A7%D8%B1%D9%87%20%D9%82%D8%B5%D8%B1%20%D9%86%D8%A7%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-palaces.html",
+   "note": "داخله فُتح ضمن برنامج «هل القصور» من 19 نوفمبر 2025 إلى 11 فبراير 2026. ما وجدنا إعلانًا لعودته حتى 29 ديسمبر 2026، فاسأل عند مدخل الطريف",
+   "geo": [
+    24.73413,
+    46.57247
+   ]
+  },
+  {
+   "id": "mishari",
+   "name": "قصر الأمير مشاري بن سعود",
+   "area": "جنوب الطريف",
+   "about": "انبنى بعد الدمار لا قبله",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%20%D8%A8%D9%86%20%D8%B3%D8%B9%D9%88%D8%AF%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-palaces.html",
+   "note": "داخله فُتح ضمن برنامج «هل القصور» من 19 نوفمبر 2025 إلى 11 فبراير 2026. ما وجدنا إعلانًا لعودته حتى 29 ديسمبر 2026، فاسأل عند مدخل الطريف"
+  },
+  {
+   "id": "abdullah-turki",
+   "name": "قصر الإمام عبدالله وقصر أخيه تركي",
+   "area": "حي الطريف",
+   "about": "آخر مقر حكم، وثقب يقولون إنه من مدفع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D9%82%D8%B5%D8%B1%20%D8%A3%D8%AE%D9%8A%D9%87%20%D8%AA%D8%B1%D9%83%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-palaces.html",
+   "note": "داخله فُتح ضمن برنامج «هل القصور» من 19 نوفمبر 2025 إلى 11 فبراير 2026. ما وجدنا إعلانًا لعودته حتى 29 ديسمبر 2026، فاسأل عند مدخل الطريف"
+  },
+  {
+   "id": "jami-turaif",
+   "name": "جامع الطريف",
+   "area": "مدخل الحي من الشمال الشرقي",
+   "about": "مصلى صغير فوق السطح للإمام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/diriyah-mosques.html",
+   "note": "ضمن نطاق الطريف. ما وجدنا صفحة رسمية تذكر أوقات الصلاة فيه"
+  },
+  {
+   "id": "sibalat-mudhi",
+   "name": "سبالة موضي ومسجدها",
+   "area": "جنوب شرق الطريف، جنب قصر سلوى",
+   "about": "وقف من زوجة أول إمام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%A8%D8%A7%D9%84%D8%A9%20%D9%85%D9%88%D8%B6%D9%8A%20%D9%88%D9%85%D8%B3%D8%AC%D8%AF%D9%87%D8%A7%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/diriyah-mosques.html",
+   "note": "ضمن نطاق الطريف بتذكرة الدرعية، ومدرجة بين معالمه في موقع الدرعية"
+  },
+  {
+   "id": "hammam",
+   "name": "حمام الطريف وبيت الضيافة",
+   "area": "حافة الطريف الجنوبية",
+   "about": "ساونا لضيوف الدولة الأولى",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%81%20%D9%88%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/turaif-palaces.html",
+   "note": "ضمن نطاق الطريف. ما وجدنا صفحة رسمية تؤكد أوقات دخول الحمام نفسه"
+  },
+  {
+   "id": "walls",
+   "name": "أسوار الدرعية وأبراجها",
+   "area": "على هضاب ضفتي الوادي",
+   "about": "62 برجًا، وبعضها واقف وحده بعيد عن السور",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B3%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20%D9%88%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%D9%87%D8%A7%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/siege-1818.html",
+   "note": "تُرى من الخارج"
+  },
+  {
+   "id": "ghasiba",
+   "name": "حي غصيبة",
+   "area": "شمال الدرعية، الضفة الشرقية للوادي",
+   "about": "البداية قبل الطريف بثلاثة قرون",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%BA%D8%B5%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/why-diriyah.html",
+   "note": "مغلقة: موقع مسور ومحمي للتنقيب الأثري"
+  },
+  {
+   "id": "samhan",
+   "name": "حي سمحان وباب سمحان",
+   "area": "جنوب غصيبة عند التقاء واديين",
+   "about": "حي كامل صار فندقًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D9%88%D8%A8%D8%A7%D8%A8%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/samhan.html",
+   "note": "الفندق يستقبل النزلاء، ومطاعمه حسب أوقاتها",
+   "geo": [
+    24.740175,
+    46.572227
+   ]
+  },
+  {
+   "id": "bujairi",
+   "name": "البجيري ومطل البجيري",
+   "area": "الضفة المقابلة للطريف",
+   "about": "اسمه من ماء تجمع في أرض منخفضة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D9%88%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/bujairi-terrace.html",
+   "note": "أيام الأسبوع من 9 صباحًا إلى 12 الليل، ونهاية الأسبوع إلى 1 ليلًا (صفحة التذاكر، نسخة 28 ديسمبر 2026). أغلب المطاعم من 4 العصر",
+   "geo": [
+    24.7392854,
+    46.5772329
+   ]
+  },
+  {
+   "id": "dhuwayhira",
+   "name": "مسجد الظويهرة",
+   "area": "شمال شرق البجيري، على شارع الملك فيصل",
+   "about": "نصف خلوته تحت الأرض",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B8%D9%88%D9%8A%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/diriyah-mosques.html"
+  },
+  {
+   "id": "sheikh-mosque",
+   "name": "جامع الشيخ محمد بن عبدالوهاب",
+   "area": "البجيري، على الوادي مقابل الطريف",
+   "about": "انبنى 4 مرات في المكان نفسه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/diriyah-mosques.html"
+  },
+  {
+   "id": "wadi-hanifa",
+   "name": "وادي حنيفة عند الدرعية",
+   "area": "بين الطريف والبجيري",
+   "about": "هنا كان السوق، في بطن الوادي نفسه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%AD%D9%86%D9%8A%D9%81%D8%A9%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/wadi-hanifa.html",
+   "note": "مفتوح للمشي، والموقع الرسمي لا يذكر أوقاتًا ولا رسومًا",
+   "geo": [
+    24.7309,
+    46.579
+   ]
+  },
+  {
+   "id": "ilb",
+   "name": "متنزه سد العلب",
+   "area": "أعلى وادي حنيفة، شمال الدرعية",
+   "about": "سمك وبلشون على أطراف الرياض",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%B3%D8%AF%20%D8%A7%D9%84%D8%B9%D9%84%D8%A8%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/wadi-hanifa.html",
+   "note": "ما وجدنا صفحة رسمية حديثة عن مواعيده، وأرقام مرافقه من تقرير تأهيله سنة 2014"
+  },
+  {
+   "id": "zallal",
+   "name": "الزلال",
+   "area": "لصق مطل البجيري",
+   "about": "جار المطل، وتحته 1400 موقف",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B2%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/bujairi-terrace.html",
+   "note": "مفتوح. كل مطعم له وقته"
+  },
+  {
+   "id": "jax",
+   "name": "حي جاكس والمتحف السعودي للفن المعاصر",
+   "area": "الدرعية الجديدة",
+   "about": "مستودعات صارت مراسم ومتحفًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%AC%D8%A7%D9%83%D8%B3%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D9%84%D9%84%D9%81%D9%86%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/jax-district.html",
+   "note": "الحي: الأحد إلى الخميس من 10 صباحًا إلى 10 ليلًا، الجمعة والسبت من 4 العصر إلى 10 ليلًا. المتحف بنفس الساعات لكنه مغلق يوم الأحد (عن House of Saud، 15 ديسمبر 2026)",
+   "geo": [
+    24.746,
+    46.531
+   ]
+  },
+  {
+   "id": "daf",
+   "name": "مركز الدرعية لفنون المستقبل",
+   "area": "البجيري، قريب من الزلال",
+   "about": "مركز كامل للفن الرقمي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20%D9%84%D9%81%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/jax-district.html",
+   "note": "الإثنين إلى السبت من 10 صباحًا إلى 10 ليلًا، والجمعة من 3 العصر (عن House of Saud). آخر معرض معلن انتهى 7 نوفمبر 2026"
+  },
+  {
+   "id": "sadus",
+   "name": "بلدة سدوس التراثية",
+   "area": "شمال غرب المحافظة، نحو 70 كم عن الرياض",
+   "about": "فيها برج أقدم من قصر سلوى",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%84%D8%AF%D8%A9%20%D8%B3%D8%AF%D9%88%D8%B3%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/sadus.html",
+   "note": "رُممت مبانيها وممراتها لاستقبال الزوار، لكن ما وجدنا صفحة رسمية بمواعيد أو تذاكر"
+  },
+  {
+   "id": "maiz",
+   "name": "ميز",
+   "area": "مطل البجيري",
+   "about": "أطباقه من مناطق المملكة الـ13، وفيه قائمة تذوق من 6 أطباق بـ385 ريال أو 8 بـ485 حسب مراجعة 2026. جرّب المصابيب بكافيار سعودي وكريمة اللومي. الحوش الخارجي حول موقد نار، وطاهيه إيليا كعدي أخذ جائزة الطاهي الشاب في أول نسخة من دليل ميشلان السعودية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Maiz%20%D9%85%D9%8A%D8%B2%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "takya",
+   "name": "تكية",
+   "area": "مطل البجيري",
+   "about": "جرّب نخاع عظم الجمل المشوي على خشبة مع خبز مدهون بالثوم وصلصة التمر، واللحم الحساوي بالرز الأحمر. الختام تارت مستوحى من الكليجا، والتراس الكبير عند مدخل الطريف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Takya%20%D8%AA%D9%83%D9%8A%D8%A9%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aseeb",
+   "name": "عسيب زلال",
+   "area": "زلال",
+   "about": "نجدي صريح: جريش وقرصان ومرقوق عجينه أسمر مع اللحم والخضار، ولحم حاشي لمن يبيه. السعر بين 250 و350 ريال للشخص حسب مراجعة 2026، فاطلبوا أطباقًا وتقاسموها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D8%B3%D9%8A%D8%A8%20%D8%B2%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20Aseeb%20Zallal",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "jareed",
+   "name": "جريد سمحان",
+   "area": "فندق باب سمحان، حي سمحان",
+   "about": "مقلقل وجريش ومطازيز وكبسة من يد الطاهي صالح الجبالي، بوصفات معروفة وتقديم جديد. المكان نفسه نجدي: أعمدة وجص تقليدي وخشب محلي وأرضية حجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Jareed%20Samhan%20%D8%AC%D8%B1%D9%8A%D8%AF%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bonjour",
+   "name": "بونجور أرابيا",
+   "area": "حي سمحان، الدرعية",
+   "about": "مو مطعم بالمعنى المعتاد: بيت نجدي قديم تحجز فيه فطورًا نجديًا، ومعه ورش طبخ وسدو ورسم. مناسب لضيف جاي من برا ويبي يمد يده في الأكل بدل ما يتفرج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bonjour%20Arabia%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "samhaniya",
+   "name": "السمحانية",
+   "area": "حي سمحان، الدرعية",
+   "about": "بدأت من بيوت مستأجرة عمرها بين 60 و120 سنة، وصارت 18 مشروعًا بين مقاهٍ ومطاعم وضيافة، وتلقى في الحي مجبب وشرق وبرجر طويق. جنبها محلات قراشيع وأنتيك، وأحلى وقتها ليل الشتاء حول النار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%85%D8%AD%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20Samhaniya",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sharq",
+   "name": "شرق",
+   "area": "السمحانية، الدرعية",
+   "about": "سفرة حساوية في بيت نجدي قديم: مجبوس حساوي باللحم، ورز بالبصل المقلي والمكسرات، وبلاليط للحلا. أصله من الأحساء وهذا فرعه في الدرعية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%B1%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D8%AD%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dips",
+   "name": "ديبس بلس",
+   "area": "الدرعية، أقل من كيلو عن حي جاكس",
+   "about": "بيت من دورين على طراز بطن الحوي النجدي: أقواس وأرض حصى وحوش مكشوف في الوسط. اطلع الدور الثاني تشوف وادي حنيفة، والنار شغالة في الشتاء، واطلب البقلاوة المحشوة حنيني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dips%20Plus%20Diriyah%20%D8%AF%D9%8A%D8%A8%D8%B3%20%D8%A8%D9%84%D8%B3%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mawtin",
+   "name": "موطن زمان للقهوة العربية",
+   "area": "حي الخالدية، الدرعية",
+   "about": "مكان بسيط على الطريقة القديمة: جلسات أرضية وأقسام خاصة للعوائل، في حي سكني مو في منطقة السياح. مع القهوة العربية أكلات شعبية وساندويتشات وحلا قديم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%88%D8%B7%D9%86%20%D8%B2%D9%85%D8%A7%D9%86%20%D9%84%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hodaj",
+   "name": "هودج",
+   "area": "شارع نعيم بن مسعود، الدرعية",
+   "about": "ديكور شعبي نجدي مع قهوة مختصة وماتشا، يعني جلسة قديمة وفنجان جديد. مسائي في العادة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%87%D9%88%D8%AF%D8%AC%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20Hodaj",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bateel",
+   "name": "كافيه بتيل الطريف",
+   "area": "حي الطريف، وادي حنيفة",
+   "about": "مقهى داخل نطاق الطريف نفسه، وجلسته الخارجية على وادي حنيفة. تقييمه 4.8 من أكثر من 3 آلاف تقييم في دليل محلي من 2026، واسأل قبل هل يلزمك تذكرة الطريف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bateel%20At%20Turaif%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "villa-mamas",
+   "name": "فيلا ماماز",
+   "area": "مطل البجيري",
+   "about": "الطاهية البحرينية رؤيا صالح تقدم طبخ البيت الخليجي قبالة جدران الطريف الطينية. اطلب موزات الغنم على الشعيرية بالصنوبر، وزيت الزيتون عندهم من الجوف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Villa%20Mamas%20%D9%81%D9%8A%D9%84%D8%A7%20%D9%85%D8%A7%D9%85%D8%A7%D8%B2%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "taleed",
+   "name": "تليد من مايكل مينا",
+   "area": "فندق باب سمحان",
+   "about": "الطاهي مايكل مينا يطبخ بحر المملكة: أخطبوط البحر الأحمر بمرق الزعفران، وربيان جدة ببهارات الكبسة. عشاء فقط من 6:30 مساءً، ومفتشو ميشلان مدحوا الخدمة والمواد، ونصيحتي تتصل قبل لأن يوم الإجازة يختلف من صفحة لصفحة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Taleed%20by%20Michael%20Mina%20%D8%AA%D9%84%D9%8A%D8%AF%20%D8%A8%D8%A7%D8%A8%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "medheef",
+   "name": "مضيف",
+   "area": "فندق باب سمحان",
+   "about": "مطعم الفندق طول اليوم، وفطوره من بدري، 6:30 صباحًا حسب موقع الدرعية. بوفيه عالمي ومخبوزات طازجة ومطبخ مكشوف في صالة نجدية الطابع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Medheef%20Bab%20Samhan%20%D9%85%D8%B6%D9%8A%D9%81%20%D8%A8%D8%A7%D8%A8%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "samhan-lounge",
+   "name": "مجلس سمحان",
+   "area": "فندق باب سمحان",
+   "about": "قهوة عربية ولقيمات خفيفة في جلسة داخلية أو في الهواء الطلق، من 8 الصباح. ومن الخميس إلى السبت يسوي الفندق أمسية ديوانية من 6 إلى 11 مساءً، فيها قهوة سعودية من الدلة وتلوين فخار للعيال، حسب خبر في يونيو 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Samhan%20Lounge%20%D9%85%D8%AC%D9%84%D8%B3%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A8%D8%A7%D8%A8%20%D8%B3%D9%85%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dahma",
+   "name": "دهمة",
+   "area": "حي جاكس",
+   "about": "مقهى داخل ورشة نجارة: عدد قديمة معلقة مثل اللوحات وأبواب منقوشة وخط عربي على الخشب. في نهاية الأسبوع يجلس فيه رسامون ونحاتون بأدواتهم، والفلات وايت بـ15 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dahma%20Cafe%20%D8%AF%D9%87%D9%85%D8%A9%20%D8%AD%D9%8A%20%D8%AC%D8%A7%D9%83%D8%B3%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "origin-jax",
+   "name": "أوريجن جاكس",
+   "area": "حي جاكس",
+   "about": "محمصة ومقهى ومكان عمل في مستودع قديم من مستودعات الحي، مساحته 329 مترًا مربعًا. فتح في 2026 والمستودع باقٍ على هيكله الصناعي، ومعه فتحة سماء تتدلى منها سلاسل معدنية وطاولة لتذوق القهوة. مسائي من 5.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Origin%20Cafe%20and%20Roasters%20Jax%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "bohemia",
+   "name": "بوهيميا",
+   "area": "حي جاكس",
+   "about": "محل أسطوانات ومقهى جاء من الخبر إلى مستودع في جاكس. الفينيل على الجدران يباع ويشترى، ومعه أشرطة كاسيت وسيديات، والقهوة من 4 العصر إلى نص الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bohemia%20Art%20Cafe%20Records%20JAX%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "offbrief",
+   "name": "أوف بريف",
+   "area": "حي جاكس",
+   "about": "تصميمه من روح مراسم الفنانين، والقائمة تتغير باستمرار. الجلسة الخارجية للجمعات والداخل أهدأ للقراءة، وخبز الموز أكثر شيء انمدح. يفتح من 7:30 الصباح حسب دليل من 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Offbrief%20Cafe%20%D8%A3%D9%88%D9%81%20%D8%A8%D8%B1%D9%8A%D9%81%20%D8%AD%D9%8A%20%D8%AC%D8%A7%D9%83%D8%B3%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "cosefan",
+   "name": "كوزفن",
+   "area": "الدرعية الجديدة، شارع الأمير عبدالله بن عبدالرحمن",
+   "about": "تشرب شاهيك وأنت تسوي كوبك على دولاب الفخار. فيه ورش خط كوفي وتذهيب وتطريز ونحت، وكل ثلاثاء جلسة لأقبح لوحة، والفائز له هدية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B2%D9%81%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9%20Cosefan",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "jax-flavors",
+   "name": "نكهات جاكس: شيبويا وهابي لاند وخطوة جمل",
+   "area": "حي جاكس",
+   "about": "دفعة فتحت في يناير 2026: شيبويا للرامن والسوشي مع الطاهي خالد عارف، وجنبه ماتشا بلا سكر مضاف، وخطوة جمل السعودية للقهوة المختصة. بعض محلات المبادرة تتبدل مع المواسم، فاسأل قبل المشوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shibuya%20Happyland%20Matcha%20JAX%20District%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "archi",
+   "name": "آرتشي",
+   "area": "زلال",
+   "about": "علامة قهوة سعودية، تقدم القهوة السعودية بتحميصها مع اللاتيه والساندويتشات. يفتح 8 الصباح، يعني تلحق فنجان قبل ما يفتح المطل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Archi%20Zallal%20%D8%A2%D8%B1%D8%AA%D8%B4%D9%8A%20%D8%B2%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nakhati",
+   "name": "نكهتي",
+   "area": "مطل البجيري",
+   "about": "جيلاتو على الطريقة الإيطالية بنكهات من هنا: قهوة عربية ومهلبية. وعندهم خبزة دافية محشوة جيلاتو، مناسبة لمشية الشتاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%83%D9%87%D8%AA%D9%8A%20Nakhati%20Gelato%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "somewhere",
+   "name": "سموير",
+   "area": "مطل البجيري",
+   "about": "أربعة أنواع حمص وأطباق عربية للمشاركة وسط بلاط أخضر وفسيفساء، ويفتح من 9 الصباح. للحلا ركن خاص، فيه ساندويتش آيس كريم بالورد ومهلبية بالتمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Somewhere%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "zahrani",
+   "name": "مزرعة صوفي ورمضان الزهراني",
+   "area": "وادي حنيفة، الدرعية",
+   "about": "ورقيات وخضار وتمر من المزرعة لبيتك، والمشي بين المزروعات مسموح. الجلوس والفرش ممنوعان وما فيها مطعم، ورحها الصباح أو في الشتاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%B5%D9%88%D9%81%D9%8A%20%D9%88%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "amazonia",
+   "name": "أمازونيا العمارية",
+   "area": "العمارية، من مراكز محافظة الدرعية",
+   "about": "مشتل مفتوح بين التلال فيه مقهى وسط النباتات وركن آيس كريم وفرن مناقيش. تطلع منه ومعك شتلة، ووقته من 4 العصر، وصفحة ثانية تذكر تذكرة دخول 35 ريال، فتأكد قبل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9%20Amazonia%20Nursery%20Farm",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "liza",
+   "name": "ليزا",
+   "area": "مطل البجيري",
+   "about": "لبناني بروح بيروت، ومن أحدث الواصلين للمطل، وتراسه قبالة الطريف. مقبلات للمشاركة ومشاوي فحم، ويفتح من الظهر، بس احجز لأنه من أكثر الجديد زحمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=LIZA%20Riyadh%20%D9%84%D9%8A%D8%B2%D8%A7%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "assouline",
+   "name": "ميزون أسولين",
+   "area": "مطل البجيري",
+   "about": "مقهى دار نشر: كتب مصورة وطبعات أولى نادرة على دورين، وبيانو حي. تراسه الواسع يطل على الطريف مباشرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Maison%20Assouline%20Riyadh%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tatel",
+   "name": "تاتيل",
+   "area": "مطل البجيري",
+   "about": "مطبخ إسباني من روح مدريد: عجة بالكمأة وباييا وسمك القد بصلصة بيل بيل. والختام حلا التوريخا الإسباني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tatel%20Riyadh%20%D8%AA%D8%A7%D8%AA%D9%8A%D9%84%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "long-chim",
+   "name": "لونغ تشيم",
+   "area": "مطل البجيري",
+   "about": "أكل شوارع بانكوك من الطاهي ديفيد تومسون، بمطبخ مكشوف. ابدأ بشوربة توم يام واختم بالمانجو مع الرز اللزج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Long%20Chim%20Riyadh%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "altopiano",
+   "name": "ألتوبيانو",
+   "area": "مطل البجيري",
+   "about": "في آخر المطل، فهو أهدأ من جيرانه. باستا يدوية وتالياتيلي بالفطر والكمأة، ومعها قيتار وماندولين، والأطفال تحت 7 سنوات ما يدخلون بعد 7 مساءً حسب صفحة من 2025.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Altopiano%20Diriyah%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "flamingo",
+   "name": "فلامينغو روم",
+   "area": "مطل البجيري",
+   "about": "بحري بطابع أفريقي وصالة وردية مليانة خضرة، وله جلسة خارجية. مسائي من 5، مقفل يوم الأحد، والأطفال تحت 12 لهم وقت محدد فاسأل قبل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Flamingo%20Room%20by%20tashas%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sum-things",
+   "name": "سم ثنقز",
+   "area": "مطل البجيري",
+   "about": "من أفكار الطاهي إيزو آني: برقر ودجاج مشوي متبل وبيتزا كمأة. جلسات داخل وبرا، وخيار سهل إذا اختلفت أذواق العيلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sum%2BThings%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "villa-fayrouz",
+   "name": "فيلا فيروز",
+   "area": "زلال",
+   "about": "لبناني بدأ في الكويت قبل أكثر من عشرين سنة. مازة وفطاير مقرمشة ومشاوي ويخنات، ومسائي في الغالب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Villa%20Fayrouz%20%D9%81%D9%8A%D9%84%D8%A7%20%D9%81%D9%8A%D8%B1%D9%88%D8%B2%20%D8%B2%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "oulu",
+   "name": "أولو",
+   "area": "زلال",
+   "about": "إيطالي بسيط وسعره خفيف: بيتزا وباستا بين 54 و59 ريال حسب مراجعة 2026. صالة فاتحة ونظيفة وخدمة ودودة، مناسب للعيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Oulu%20%D8%A3%D9%88%D9%84%D9%88%20%D8%B2%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "aok",
+   "name": "أيه أو كيه كيتشن",
+   "area": "زلال",
+   "about": "من الإفطار للعشاء على خط البحر المتوسط وكاليفورنيا، بلا سكر مكرر، والجلوتين والألبان عندهم بحساب. جرّب بان كيك التوت أو سيفيتشي السيباس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=A.O.K%20Kitchen%20Zallal%20%D8%B2%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "angelina",
+   "name": "أنجلينا",
+   "area": "مطل البجيري",
+   "about": "صالة شاي باريسية بديكور الزمن الجميل. المشهور فيها شيئان: الشوكولاتة الساخنة بالكريمة، وحلا المون بلان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Angelina%20Paris%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "cova",
+   "name": "كوفا",
+   "area": "مطل البجيري",
+   "about": "محل حلويات ميلاني عريق، نخيل جنب الطاولات وقهوة إيطالية ومعجنات محشوة كريمة. يفتح 9 الصباح كل يوم إلا الأحد من العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cova%20Diriyah%20%D9%83%D9%88%D9%81%D8%A7%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "chocolaterie",
+   "name": "شوكولاتري رويال",
+   "area": "مطل البجيري",
+   "about": "شوكولاتة وماكرون وشوكولاتة ساخنة، تختار بالحبة أو علبة هدية. كل يوم من 3 العصر إلى 1 الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Chocolaterie%20Royale%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dg-caffe",
+   "name": "مقهى دولتشي آند غابانا",
+   "area": "مطل البجيري",
+   "about": "مقهى دار الأزياء الإيطالية: إسبريسو وتيراميسو وكابريزي. مناسب لوقفة قصيرة وصورة، من 2 الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dolce%20%26%20Gabbana%20Caffe%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "brunch-cake",
+   "name": "برنش آند كيك",
+   "area": "مطل البجيري",
+   "about": "أطباقه تنأكل بالعين أول: فطائر بالفواكه وأوعية سموذي وبيض وردي. تأكد من وقته قبل ما تنوي الفطور، موقع الدرعية يكتب أنه يفتح 5 العصر ويقفل الأحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Brunch%20%26%20Cake%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sarabeths",
+   "name": "سارابيث",
+   "area": "مطل البجيري",
+   "about": "فطور نيويورك: بان كيك طري وبيض بنديكت ومربى فواكه. طلب مضمون مع العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sarabeth%27s%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%A8%D8%AC%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9",
+   "page": "https://diriyah.naifalduraywish.com/eat.html"
+  }
+ ]
+}

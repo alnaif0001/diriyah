@@ -1,0 +1,59 @@
+# أشياء لا تعرفها عن الدرعية
+
+> دليل مستقل عن الدرعية في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://diriyah.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الدرعية في يوم واحد](https://diriyah.naifalduraywish.com/one-day.html): الأماكن قريبة من بعض، والسر كله في الترتيب.
+- [تذكرة الدرعية](https://diriyah.naifalduraywish.com/tickets-hours.html): تذكرة واحدة للطريف والبجيري، وأماكن كثيرة بلا تذكرة.
+- [وين تاكل نجدي في الدرعية؟](https://diriyah.naifalduraywish.com/najdi-food.html): جريش كان يُؤكل فطورًا وغداء وعشاء، وما زال على كل سفرة نجدية.
+- [مطاعم مطل البجيري](https://diriyah.naifalduraywish.com/bujairi-restaurants.html): أكثر من 20 مطعمًا، وهذي تعينك تختار واحدًا.
+- [كافيهات الدرعية وفطورها](https://diriyah.naifalduraywish.com/cafes.html): قهوة في بيت طين، وقهوة في ورشة نجارة، وفطور قبل ما تصحى المطاعم.
+- [الدرعية مع الأطفال](https://diriyah.naifalduraywish.com/kids.html): عصر واحد فيه وادٍ وخيل وجدار يتكلم وجيلاتو.
+- [أفضل وقت لزيارة الدرعية](https://diriyah.naifalduraywish.com/best-time.html): أحلى ما في الدرعية ليلي، فاختر شهرًا ليله حلو.
+- [موسم الدرعية 2027](https://diriyah.naifalduraywish.com/diriyah-season.html): الموسم الجديد لم يُعلن، والدرعية نفسها مفتوحة.
+- [يوم التأسيس 2027 في الدرعية](https://diriyah.naifalduraywish.com/founding-day.html): ثلاثة قرون على 1727، والمكان نفسه.
+- [كيف توصل الدرعية؟](https://diriyah.naifalduraywish.com/getting-there.html): وصّل نفسك للمطل، والباقي على رجليك.
+- [هدايا الدرعية](https://diriyah.naifalduraywish.com/gifts.html): أشياء مكتوب عليها الدرعية، أو معمولة فيها.
+- [سقوط الدرعية 1818](https://diriyah.naifalduraywish.com/siege-1818.html): مدينة من طين صمدت قدام المدافع من الربيع إلى سبتمبر.
+- [ليش سميت الدرعية بهذا الاسم؟](https://diriyah.naifalduraywish.com/why-diriyah.html): الاسم سافر من شرق الجزيرة إلى وادي حنيفة.
+- [ليش حي الطريف في اليونسكو؟](https://diriyah.naifalduraywish.com/unesco-turaif.html): حي من طين، ولجنة ترددت ثم وافقت.
+
+## معالم
+- [حي الطريف في الدرعية](https://diriyah.naifalduraywish.com/at-turaif.html): 13 قصرًا و5 مساجد من الطين، فوق الوادي بنحو 20 مترًا.
+- [قصر سلوى في الدرعية](https://diriyah.naifalduraywish.com/salwa-palace.html): سبعة مبانٍ تلاصقت جيلًا بعد جيل، ومنها كانت تُدار الدولة السعودية الأولى.
+- [متاحف حي الطريف في الدرعية](https://diriyah.naifalduraywish.com/turaif-museums.html): خمسة متاحف في بيوت من طين، وما تفتح إلا العصر.
+- [قصور حي الطريف](https://diriyah.naifalduraywish.com/turaif-palaces.html): قصر مثلث، وقصر انبنى بعد الدمار، وثقب يقولون إنه من مدفع.
+- [مساجد الدرعية التاريخية](https://diriyah.naifalduraywish.com/diriyah-mosques.html): مصلى فوق السطح، ومصلى تحت الأرض، ومسجد انبنى أربع مرات.
+- [مطل البجيري في الدرعية](https://diriyah.naifalduraywish.com/bujairi-terrace.html): أكثر من 20 مطعمًا ومقهى، وقدامها قصر سلوى.
+- [وادي حنيفة في الدرعية وسد العلب](https://diriyah.naifalduraywish.com/wadi-hanifa.html): في بطنه كان السوق، ومنه طين القصور، وعليه اليوم ممشى.
+- [حي سمحان والسمحانية بالدرعية](https://diriyah.naifalduraywish.com/samhan.html): حي قاوم الحصار إلى آخره، وتقدر اليوم تتقهوى فيه.
+- [حي جاكس في الدرعية](https://diriyah.naifalduraywish.com/jax-district.html): مستودعات من السبعينات صارت مراسم وقاعات عرض ومقاهي.
+- [بلدة سدوس التراثية](https://diriyah.naifalduraywish.com/sadus.html): بلدة مسوّرة فيها برج أقدم من قصر سلوى بنحو 80 سنة.
+
+## فصول الدليل
+- [الرئيسية](https://diriyah.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن الدرعية](https://diriyah.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الدرعية](https://diriyah.naifalduraywish.com/landmarks.html): 23 معلمًا بمواعيدها
+- [قبل ما تجي](https://diriyah.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://diriyah.naifalduraywish.com/eat.html): 42 مكانًا للأكل والقهوة
+- [السفرة](https://diriyah.naifalduraywish.com/food.html): 13 صنفًا ومتى تؤكل
+- [بيت من طين](https://diriyah.naifalduraywish.com/history.html): الجدار والباب وأسماء الغرف
+- [الوادي](https://diriyah.naifalduraywish.com/nature.html): الوادي والشعاب والنخل والجو
+- [الجديد والفعاليات](https://diriyah.naifalduraywish.com/new.html): وش شغال ووش انتهى
+- [الدرعية بالأرقام](https://diriyah.naifalduraywish.com/numbers.html): 14 رقمًا بمصادرها
+- [صنعة وعادة](https://diriyah.naifalduraywish.com/people.html): الحرف والعرضة والألعاب
+- [ترجع معك](https://diriyah.naifalduraywish.com/products.html): 15 منتجًا ووين تلقاها
+- [المسارات](https://diriyah.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://diriyah.naifalduraywish.com/secrets.html): 28 معلومة قصيرة
+- [المجتمع](https://diriyah.naifalduraywish.com/society.html): السوق والعلم والمزارع
+- [الحكاية](https://diriyah.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة](https://diriyah.naifalduraywish.com/tour.html): مجسم الأرض و17 محطة
+- [رحلتك](https://diriyah.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://diriyah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
