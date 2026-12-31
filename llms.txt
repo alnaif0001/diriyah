@@ -57,3 +57,4 @@
 - [الجولة](https://diriyah.naifalduraywish.com/tour.html): مجسم الأرض و17 محطة
 - [رحلتك](https://diriyah.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://diriyah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://diriyah.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
